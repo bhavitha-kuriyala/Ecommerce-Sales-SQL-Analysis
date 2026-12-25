@@ -1,0 +1,11 @@
+order_id,customer_name,city,category,product_name,order_value,order_date,payment_mode
+ORD101,Rahul Sharma,Hyderabad,Electronics,Laptop,55000,2026-01-15,UPI
+ORD102,Priya Reddy,Bengaluru,Furniture,Office Chair,8500,2026-01-18,Card
+ORD103,Anil Kumar,Hyderabad,Electronics,Headphones,2500,2026-02-02,UPI
+ORD104,Sneha Verma,Chennai,Electronics,Wireless Mouse,1200,2026-02-10,COD
+ORD105,Vikram Singh,Mumbai,Furniture,Study Table,12000,2026-02-14,Card
+ORD106,Rahul Sharma,Hyderabad,Electronics,Smart Watch,4500,2026-03-01,UPI
+ORD107,Kavya Nair,Bengaluru,Electronics,Monitor,14000,2026-03-05,Card
+ORD108,Priya Reddy,Bengaluru,Home Decor,Desk Lamp,1500,2026-03-12,UPI
+ORD109,Rohan Das,Delhi,Electronics,Keyboard,2200,2026-03-20,COD
+ORD110,Anil Kumar,Hyderabad,Furniture,Bookshelf,6500,2026-04-02,Card
